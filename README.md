@@ -1,4 +1,4 @@
-# Old-Photo-Restoration-Project
+# Old-Photo-Restoration-Project (Deep latent space Translation) with Python (PyTorch)
 
 **Name:** Old Photo Restoration via Deep Latent Space Translation <br />
 **Article:** https://arxiv.org/pdf/2009.07047v1.pdf
